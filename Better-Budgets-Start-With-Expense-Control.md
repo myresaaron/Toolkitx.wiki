@@ -8,7 +8,8 @@ The Importance of Effective Management
 •	Stronger Compliance: Structured processes simplify adherence to company policies and regulatory standards.
 •	Higher Productivity: Streamlined workflows save employee time, enabling greater focus on essential tasks.
 •	Better Financial Oversight: Real-time spending data offers insights for improved budget planning and cost management.
-Common Challenges in Time and Expense Management
+
+Common Challenges in [Time and Expense Management](https://sites.google.com/view/boostcomplianceautomatetimeexp/home) 
 
 Despite its importance, organizations often face challenges in managing time and expenses effectively:
 
