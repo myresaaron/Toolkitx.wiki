@@ -27,6 +27,8 @@ The Seven Quality Management Principles
 •	Improvement – Fostering ongoing organizational enhancement.
 •	Evidence-Based Decisions – Using analysis and data for choices.
 •	Relationship Management – Managing key supplier/stakeholder partnerships.
+
+[Explore More](https://sites.google.com/view/coreelementsofqualitymanagemen/home) 
 The Plan Do Check Act (PDCA) Cycle
 Central to quality systems, PDCA is a four-step model for continuous improvement:
 1.	Plan – Establish objectives and necessary processes.
