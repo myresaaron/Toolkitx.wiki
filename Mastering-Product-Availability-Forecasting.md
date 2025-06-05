@@ -63,3 +63,5 @@ Availability forecasting transforms operations, cuts costs, and improves custome
 
 For a competitive edge, investing in robust availability forecasting is a strategic imperative for future growth.
 Provide Real-Time Forecasting with ToolkitX’s Availability Forecasting software - https://toolkitx.com/campaign/availability-forecasting/
+
+[Browse More ](https://sites.google.com/view/predictavailabilitydrivebusine/home) 
