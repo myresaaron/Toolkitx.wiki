@@ -80,3 +80,5 @@ By applying these selection criteria, organizations can choose a marine coordina
 Whether managing a burgeoning offshore wind portfolio or overseeing supply chains for multiple oil rigs, ToolkitX’s marine coordination solution delivers the flexibility, reliability, and intelligence needed to stay ahead of the curve.
 In the dynamic realm of maritime logistics, marine coordination is no longer a luxury but a necessity. By integrating GPS-based marine tracking, robust communication channels, and intelligent scheduling tools, organizations can safeguard personnel, optimize vessel utilization, and maintain seamless compliance with evolving regulations.
 If you’re ready to transform your maritime operations with a cutting-edge coordination platform, explore ToolkitX’s GPS tracking and marine coordination solutions. Visit https://toolkitx.com/campaign/gps-tracking/ today to schedule a demo and see how you can steer your fleet toward greater efficiency and safety.
+
+[Browse More](https://sites.google.com/view/streamline-operations-with-mar/home)
