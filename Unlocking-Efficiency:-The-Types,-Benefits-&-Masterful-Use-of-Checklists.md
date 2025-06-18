@@ -36,3 +36,5 @@ The versatility of checklists makes them indispensable across the professional s
 •	Manufacturing: Controlling intricate production lines and scheduling essential equipment upkeep.
 •	Event Planning: Coordinating complex logistics, timelines, and vendor interactions seamlessly.
 From operating rooms to construction sites and control towers, the humble checklist remains a cornerstone of precision, safety, and peak performance.
+
+[https://sites.google.com/view/checklistsunlockedyourguidetot/home](https://sites.google.com/view/checklistsunlockedyourguidetot/home)
