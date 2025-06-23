@@ -45,3 +45,5 @@ Ready to transform how you manage maintenance?
 
 Explore ToolkitX's Work Order Management solution – designed to unify requests, automate dispatching, and unlock powerful operational insights: 
 https://toolkitx.com/campaign/workorder-management/
+
+https://sites.google.com/view/enhance-workflow-efficiency-ke/home
