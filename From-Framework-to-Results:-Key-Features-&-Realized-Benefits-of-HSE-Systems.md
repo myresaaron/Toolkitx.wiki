@@ -41,3 +41,5 @@ Your Next Step in HSE Evolution
 Elevate protection, compliance, and sustainability. Explore ToolkitX’s HSE solution and redefine your standards.
 The Path Forward
 With a cohesive HSE framework, dynamic strategies, and ToolkitX’s technology, you can protect your people, preserve the environment, and sustain compliance. Begin your journey to a safer, cleaner tomorrow: https://toolkitx.com/campaign/hse/
+
+[https://sites.google.com/view/why-invest-in-an-hse-managemen/home](https://sites.google.com/view/why-invest-in-an-hse-managemen/home)
