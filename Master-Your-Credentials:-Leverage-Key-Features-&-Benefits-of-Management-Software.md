@@ -31,3 +31,6 @@ ToolkitX unifies credential oversight into a single, powerful mission. Monitor e
 Revolutionize Your Credential Management Now
 Close compliance loopholes and command your certification landscape. See firsthand how ToolkitX provides the automation, security, and clarity your organization needs. Schedule your personalized demo today:
 https://toolkitx.com/campaign/certificate-management/
+
+
+[https://sites.google.com/view/tame-certification-chaos-essen/home](https://sites.google.com/view/tame-certification-chaos-essen/home)
