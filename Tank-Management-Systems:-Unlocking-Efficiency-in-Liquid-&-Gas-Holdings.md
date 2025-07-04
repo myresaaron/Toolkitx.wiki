@@ -36,3 +36,5 @@ Maximizing Your Management Investment: Unlock the full potential of your system:
 Solutions like ToolKitX represent a fundamental evolution in storage management. By embracing perpetual monitoring, exacting inventory control, and frictionless system integration, organizations elevate their operations to unprecedented levels of efficiency, safety, and financial performance.
 Ready to Transform Your Storage Infrastructure?
 Discover how ToolKitX can turn your tanks into powerful assets of efficiency and reliability. Experience the Future of Tank Management – [Request Your Personalized Demo Today](https://toolkitx.com/campaign/tank-management/)!
+
+[https://sites.google.com/view/tank-management-systems-the-ba/home](https://sites.google.com/view/tank-management-systems-the-ba/home)
