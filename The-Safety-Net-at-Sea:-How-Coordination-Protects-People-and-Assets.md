@@ -39,3 +39,5 @@ Applying these principles ensures you select a platform ready for both current d
 Whether overseeing a growing offshore wind fleet or managing intricate oil and gas supply chains, ToolkitX’s marine coordination solution provides the adaptable, dependable intelligence required to maintain a competitive edge.
 In today's demanding maritime landscape, sophisticated coordination is imperative. Integrating precise GPS tracking, robust communications, and intelligent planning tools empowers organizations to protect personnel, maximize vessel use, and navigate evolving regulations smoothly.
 Ready to revolutionize your maritime operations? Discover ToolkitX’s advanced GPS tracking and marine coordination platform. Visit https://toolkitx.com/campaign/gps-tracking/ to schedule a demonstration and chart a course towards heightened efficiency and safety.
+
+[https://sites.google.com/view/orchestratingoceanoperationsad/home](https://sites.google.com/view/orchestratingoceanoperationsad/home)
