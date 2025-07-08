@@ -30,3 +30,5 @@ Implementing Successfully: Key Steps
 3.	Start Small, Scale Smart: Launch a pilot program in one region or lane, gather feedback, and optimize before a company-wide rollout.
 4.	Empower Your Team: Commit to thorough training and change management through interactive workshops to drive adoption and proficiency.
 Ready to revolutionize your supply chain? Discover how ToolkitX's Logistics Orchestration Platform can streamline operations, slash costs, and delight your customers. Experience the difference firsthand.
+
+[https://sites.google.com/view/beyondspreadsheetsintelligentl/home](https://sites.google.com/view/beyondspreadsheetsintelligentl/home)
