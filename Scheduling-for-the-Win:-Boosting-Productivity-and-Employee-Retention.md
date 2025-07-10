@@ -52,3 +52,5 @@ Take Control of Your Employee Scheduling Today
 Efficient employee scheduling is vital for business success. With ToolKitX, you can simplify scheduling, enhance productivity, and ensure compliance—all from one platform.
 
 [Request a Demo](https://toolkitx.com/campaign/employee-scheduling/) today and experience the benefits of streamlined employee scheduling.
+
+[https://sites.google.com/view/beyondtherosterwhyemployeesche/home](https://sites.google.com/view/beyondtherosterwhyemployeesche/home)
