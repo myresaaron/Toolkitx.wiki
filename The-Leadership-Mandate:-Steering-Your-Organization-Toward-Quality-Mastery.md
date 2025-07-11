@@ -46,3 +46,5 @@ Transform Your Quality Trajectory Today
 Explore how ToolkitX’s solution can simplify your QMS, fortify compliance, and accelerate your improvement journey.
 👉 Experience ToolkitX Quality Management Software
 https://toolkitx.com/campaign/quality-management/
+
+[https://sites.google.com/view/beyond-compliance-cultivating-/home](https://sites.google.com/view/beyond-compliance-cultivating-/home)
