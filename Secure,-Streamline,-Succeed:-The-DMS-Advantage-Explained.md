@@ -29,3 +29,5 @@ Optimize your DMS investment with this tactical approach:
 4.	Enable Your Workforce: Deliver hands-on instruction and clear reference materials so teams adeptly locate, contribute to, and collaborate on documents.
 5.	Track, Analyze, Enhance: Consistently monitor performance indicators—search duration, workflow velocity, user uptake—to inform continuous system refinement.
 Ready to convert document disarray into digital command? Experience how Platform redefines document capture, protection, and teamwork. Claim your complimentary personalized demonstration now: https://toolkitx.com/campaign/document-management-system
+
+[https://sites.google.com/view/taming-the-data-deluge-your-gu/home](https://sites.google.com/view/taming-the-data-deluge-your-gu/home)
