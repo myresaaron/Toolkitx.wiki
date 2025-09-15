@@ -49,3 +49,5 @@ Discover how ToolKitX can reinvent your tank farms as paradigms of efficiency an
 Experience the Future of Storage Technology – Arrange Your Personalized Demonstration Today.
 
 https://toolkitx.com/campaign/tank-management/
+
+https://sites.google.com/view/the-digital-revolution-in-indu/home
