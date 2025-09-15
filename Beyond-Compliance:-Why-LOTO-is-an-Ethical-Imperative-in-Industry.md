@@ -27,3 +27,5 @@ The Unwavering Principle
 Ultimately, Lockout/Tagout remains the bedrock of industrial safety. It is a covenant between an organization and its workforce—a promise that no job is so urgent that it cannot be done safely. By championing a rigorous LOTO culture, companies do more than prevent disasters; they affirm that their greatest asset will always be the people they protect.
 Ready to fortify your safety protocols?
 [Book a Free Demo Call Today @ https://toolkitx.com/campaign/loto/](https://toolkitx.com/campaign/loto/)
+
+https://sites.google.com/view/beyondcompliancewhylotoisaneth/home
