@@ -33,3 +33,4 @@ The true brilliance of the checklist is its boundless relevance. It is a pillar 
 •	Construction: Managing sprawling projects with phased quality approvals, site safety audits, and compliance verifications.
 •	Manufacturing: Guaranteeing product uniformity by directing assembly lines and equipment servicing.
 •	Event Management: Coordinating flawless experiences through detailed master plans and partner liaisons.
+https://sites.google.com/view/clarityinchaosthechecklistasyo/home
