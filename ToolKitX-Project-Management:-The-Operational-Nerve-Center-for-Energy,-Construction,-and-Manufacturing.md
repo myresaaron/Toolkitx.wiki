@@ -34,3 +34,5 @@ For projects operating in demanding, rapid-paced environments, you require a sys
 Ready to see the difference? Schedule a personalized demonstration to explore the platform's planning, risk management, permitting, and reporting features using a scenario from your own operations. Visit the ToolKitX Project Management module page to learn how you can start delivering projects that are consistently safe, on schedule, and within financial boundaries.
 
 Book a free demo @ [https://toolkitx.com/campaign/project-management/](https://www.blogger.com/blog/post/edit/928211925750495726/9173974947239416258?hl=en-GB#)
+
+https://sites.google.com/view/toolkitxprojectmanagementtheop/home
