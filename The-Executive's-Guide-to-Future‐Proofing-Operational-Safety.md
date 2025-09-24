@@ -25,3 +25,5 @@ Investing in a specialized [HSE platform](https://www.blogger.com/blog/post/edit
 Ready to leave outdated methods behind? Modern HSE technology is your catalyst for seamless operations, reduced risk, and unwavering protection for your most valuable assets—your team and the world you operate in. Make the critical move toward a more secure and sustainable tomorrow.
 
 Witness the difference firsthand. Schedule your personalized demo today: [https://toolkitx.com/campaign/hse/](https://www.blogger.com/blog/post/edit/928211925750495726/317467679461885232?hl=en-GB#)
+
+https://sites.google.com/view/from-risk-to-resilience-transf/home
