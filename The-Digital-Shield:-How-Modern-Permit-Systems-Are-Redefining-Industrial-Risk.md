@@ -62,3 +62,5 @@ https://www.toolkitx.com/blogsdetails.aspx?title=How-a-permit-to-work-system-imp
 
 
 https://www.toolkitx.com/blogsdetails.aspx?title=Sustainable-permit-to-work-(PTW):-go-paperless-and-keep-safety-tight
+
+https://sites.google.com/view/thedigitalshieldhowmodernpermi/home
