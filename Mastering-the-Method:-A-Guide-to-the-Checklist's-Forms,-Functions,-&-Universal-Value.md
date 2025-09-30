@@ -39,3 +39,5 @@ https://toolkitx.com/blogsdetails.aspx?title=Sustainable-permit-to-work-(PTW):-g
 https://toolkitx.com/blogsdetails.aspx?title=Data-driven-decision-making-in-EHS:-what-to-track,-and-where-to-start 
 https://toolkitx.com/blogsdetails.aspx?title=How-a-permit-to-work-system-improves-efficiency-(and-safety) 
 https://toolkitx.com/blogsdetails.aspx?title=The-real-cost-of-safety-violations-in-2025:-fines,-downtime,-and-the-$1b/week-problem
+
+https://sites.google.com/view/masteringthemethodaguidetothec/home
