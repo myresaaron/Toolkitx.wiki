@@ -48,3 +48,16 @@ https://toolkitx.com/blogsdetails.aspx?title=Hot-work-permit:-definition,-requir
 https://toolkitx.com/blogsdetails.aspx?title=Optimizing-the-Permit-to-Work-(PTW)-Process:-A-Practical-Guide
 
 https://toolkitx.com/blogsdetails.aspx?title=Shift-handover:-a-practical-guide-to-doing-it-right-in-PTW
+
+ https://businessanalyticsandtrends.blogspot.com/2025/10/beyond-spreadsheets-achieving-total.html 
+https://sites.google.com/view/beyond-spreadsheets-achieving-/home 
+https://pdf24x7.com/live/beyond-spreadsheets--achieving-total-visibility-in-time---expense-management 
+https://linkgeanie.com/news/beyond-spreadsheets--achieving-total-visibility-in-time-aand-expense-management 
+https://bdnews55.com/2025/10/01/beyond-spreadsheets-achieving-total-visibility-in-time-expense-management-2/ 
+https://saastools.bloggersdelight.dk/2025/10/01/beyond-spreadsheets-achieving-total-visibility-in-time-expense-management/ 
+http://toolkitxsaasblog.weebly.com/blogs/beyond-spreadsheets-achieving-total-visibility-in-time-expense-management 
+https://medium.com/@teamgni247/beyond-spreadsheets-achieving-total-visibility-in-time-expense-management-fbe7d0ae6ae2 
+https://github.com/myresaaron/Toolkitx/wiki/Beyond-Spreadsheets:-Achieving-Total-Visibility-in-Time-&-Expense-Management 
+https://lava-warbler-b70.notion.site/Beyond-Spreadsheets-Achieving-Total-Visibility-in-Time-Expense-Management-27fe750e90ae8015af1fd116b142cc15?source=copy_link 
+https://www.pearltrees.com/myresaaron2/article-pr-toolkitx/id94973352/item749912381 
+https://latimesreporters.com/news/beyond-spreadsheets--achieving-total-visibility-in-time---expense-management 
