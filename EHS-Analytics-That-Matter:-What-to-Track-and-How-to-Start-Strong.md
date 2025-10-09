@@ -41,3 +41,17 @@ Strong analytics rest on strong governance. Establish data ownership (who collec
 When EHS decisions are guided by consistent, trustworthy data, you get fewer surprises, faster corrective actions, and credible proof of improvement. Start with focused goals, track the metrics that matter, and build momentum through clear wins—your program will evolve from reactive compliance to proactive risk leadership.
 
 Book a free demo @ [https://toolkitx.com/blogsdetails.aspx?title=Data-driven-decision-making-in-EHS:-what-to-track,-and-where-to-start](https://www.blogger.com/blog/post/edit/928211925750495726/8128232639507555291?hl=en-GB#)
+
+https://businessanalyticsandtrends.blogspot.com/2025/10/ehs-analytics-that-matter-what-to-track.html 
+https://sites.google.com/view/ehs-analytics-that-matter-what/home 
+https://pdf24x7.com/live/ehs-analytics-that-matter--what-to-track-and-how-to-start-strong 
+https://bdnews55.com/2025/10/09/ehs-analytics-that-matter-what-to-track-and-how-to-start-strong/ 
+https://saastools.bloggersdelight.dk/2025/10/09/ehs-analytics-that-matter-what-to-track-and-how-to-start-strong/ 
+http://toolkitxsaasblog.weebly.com/blogs/ehs-analytics-that-matter-what-to-track-and-how-to-start-strong 
+https://www.cqcinvestigations.co.uk/ehs-analytics-that-matter-what-to-track-and-how-to-start-strong/ 
+https://elovebook.com/friends-nearby/ 
+https://medium.com/@myresaaron4/ehs-analytics-that-matter-what-to-track-and-how-to-start-strong-09eed3e19143 
+https://github.com/myresaaron/Toolkitx/wiki/EHS-Analytics-That-Matter:-What-to-Track-and-How-to-Start-Strong 
+https://lava-warbler-b70.notion.site/EHS-Analytics-That-Matter-What-to-Track-and-How-to-Start-Strong-287e750e90ae80f698ebe9d2661bf89a?source=copy_link 
+https://www.pearltrees.com/myresaaron2/article-pr-toolkitx/id94973352/item752561456 
+https://latimesreporters.com/news/ehs-analytics-that-matter--what-to-track-and-how-to-start-strong 
