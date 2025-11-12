@@ -1,4 +1,4 @@
-Your business runs on paperwork made digital—procedures, permits, drawings, SOPs, contracts, and records. A modern [Document Management System](https://www.blogger.com/blog/post/edit/928211925750495726/1416837744222304073?hl=en-GB#) (DMS) pulls that scattered content into a governed, searchable, audit-ready workspace so teams move quickly and errors shrink. ToolKitX’s DMS is built for high-stakes environments where accuracy, authorization, and a clear trail of activity are non-negotiable—think asset-intensive sites, field crews, and compliance-driven functions.
+Your business runs on paperwork made digital—procedures, permits, drawings, SOPs, contracts, and records. A modern [Document Management System](https://www.blogger.com/blog/post/edit/928211925750495726/5618065505922413771?hl=en-GB#) (DMS) pulls that scattered content into a governed, searchable, audit-ready workspace so teams move quickly and errors shrink. ToolKitX’s DMS is built for high-stakes environments where accuracy, authorization, and a clear trail of activity are non-negotiable—think asset-intensive sites, field crews, and compliance-driven functions.
 
 DMS, Explained
 
@@ -56,4 +56,4 @@ Getting Started
 
 Identify your highest-value document families (permits, procedures, drawings). Map approval chains and retention rules once—then let the DMS enforce them, every time. As adoption grows, connect relevant ToolKitX modules so documents surface exactly when and where they’re needed: inside the workflow, on the device, at the point of work.
 
-Book a free demo: [https://toolkitx.com/campaign/document-management-system/](https://www.blogger.com/blog/post/edit/928211925750495726/1416837744222304073?hl=en-GB#)
+Book a free demo: [https://toolkitx.com/campaign/document-management-system/](https://www.blogger.com/blog/post/edit/928211925750495726/5618065505922413771?hl=en-GB#)
