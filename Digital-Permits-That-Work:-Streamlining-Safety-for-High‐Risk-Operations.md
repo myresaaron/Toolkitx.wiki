@@ -1,4 +1,4 @@
-Managing hazardous work isn’t just paperwork — it’s the final line of defence that keeps people, equipment, and operations from avoidable harm. A modern [digital Permit-to-Work (PTW) platform](https://www.blogger.com/blog/post/edit/928211925750495726/8825748125851483872?hl=en-GB#) turns high-risk tasks into a controlled, auditable process by collecting permits, approvals, isolations, evidence and live status updates inside a single, secure workspace. Rather than hunting down signatures in emails, printouts or scattered spreadsheets, crews use one shared platform with unambiguous ownership, up-to-the-minute progress, and an unbroken audit trail.
+Managing hazardous work isn’t just paperwork — it’s the final line of defence that keeps people, equipment, and operations from avoidable harm. A modern [digital Permit-to-Work (PTW) platform](https://toolkitx.com/campaign/permit-to-work/) turns high-risk tasks into a controlled, auditable process by collecting permits, approvals, isolations, evidence and live status updates inside a single, secure workspace. Rather than hunting down signatures in emails, printouts or scattered spreadsheets, crews use one shared platform with unambiguous ownership, up-to-the-minute progress, and an unbroken audit trail.
 
 What a Permit Actually Does
 
@@ -41,6 +41,6 @@ How to Start Moving Away from Paper
 
 If permits still live in shared drives, inboxes or filing cabinets, begin by converting the most common permit types — hot work, confined-space entry and electrical isolation — into digital templates. Standardize those forms, then expand digital workflows to cover related processes like LOTO, inspections and training. Mobile access allows field teams to request, review and close permits without returning to an office. Dashboards will quickly highlight recurring delays, missing controls and risk trends so you can refine the process over time.
 
-Curious to see it in action? Explore the workflow here → [https://toolkitx.com/campaign/permit-to-work/](https://www.blogger.com/blog/post/edit/928211925750495726/8825748125851483872?hl=en-GB#)
+Curious to see it in action? Explore the workflow here → https://toolkitx.com/campaign/permit-to-work/
 
- [https://businessanalyticsandtrends.blogspot.com/2025/12/chemical-work-permit-comprehensive.html](https://www.blogger.com/blog/post/edit/928211925750495726/8825748125851483872?hl=en-GB#)
+ [https://businessanalyticsandtrends.blogspot.com/2025/12/chemical-work-permit-comprehensive.html](https://www.blogger.com/blog/post/edit/928211925750495726/1711301755584604791?hl=en-GB#)
